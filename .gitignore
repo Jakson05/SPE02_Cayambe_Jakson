@@ -1,0 +1,6 @@
+# Ejecutable compilado
+sjf
+# Archivos objeto
+*.o
+# Archivos temporales
+*~
